@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Fredoka", "Be Vietnam Pro", system-ui, sans-serif;
+  --font-script: "Pacifico", "Brush Script MT", cursive;
+}
+
+:root {
+  --sage: #99c280;
+  --cream: #faf7d8;
+  --paper: #f3f2ee;
+  --cobalt: #1a56b0;
+  --crimson: #b9262b;
+  --ink: #22252a;
+  --tape-beige: #dfd6c0;
+  --tape-yellow: #fbe86f;
+}
+
+/* Signature alternating vertical sage-green & warm buttercream stripes from fortfolio.pdf */
+.stripe-canvas {
+  background-color: var(--cream);
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--sage) 0px,
+    var(--sage) 36px,
+    var(--cream) 36px,
+    var(--cream) 72px
+  );
+}
+
+/* Recycled textured paper sheet matching template slides */
+.paper-sheet {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(rgba(34, 37, 42, 0.055) 1px, transparent 0),
+    radial-gradient(rgba(120, 110, 95, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(26, 86, 176, 0.03) 0.8px, transparent 0);
+  background-size: 28px 28px, 43px 43px, 61px 61px;
+  background-position: 0 0, 14px 19px, 7px 31px;
+  box-shadow: 0 18px 45px rgba(24, 42, 22, 0.14), 0 2px 8px rgba(24, 42, 22, 0.08);
+}
+
+/* White chunky display letters with thick royal cobalt-blue outline */
+.outlined-title {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  color: #ffffff;
+  -webkit-text-stroke: 7px #1a56b0;
+  paint-order: stroke fill;
+  text-shadow: 0 3px 0 rgba(26, 86, 176, 0.22);
+  letter-spacing: 0.02em;
+  line-height: 1.08;
+}
+
+.outlined-title-sm {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  color: #ffffff;
+  -webkit-text-stroke: 5px #1a56b0;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 0 rgba(26, 86, 176, 0.2);
+  letter-spacing: 0.02em;
+  line-height: 1.12;
+}
+
+.outlined-cover-script {
+  font-family: var(--font-script), cursive;
+  color: #ffffff;
+  -webkit-text-stroke: 12px #1a56b0;
+  paint-order: stroke fill;
+  filter: drop-shadow(0 5px 0 rgba(26, 86, 176, 0.22));
+  line-height: 1.15;
+}
+
+.outlined-cover-bold {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  color: #ffffff;
+  -webkit-text-stroke: 15px #1a56b0;
+  paint-order: stroke fill;
+  filter: drop-shadow(0 6px 0 rgba(26, 86, 176, 0.22));
+  line-height: 0.98;
+}
+
+@media (max-width: 640px) {
+  .outlined-title {
+    -webkit-text-stroke: 5px #1a56b0;
+  }
+  .outlined-cover-script {
+    -webkit-text-stroke: 8px #1a56b0;
+  }
+  .outlined-cover-bold {
+    -webkit-text-stroke: 10px #1a56b0;
+  }
+}
+
+/* Polaroid card styling */
+.polaroid-card {
+  background: #ffffff;
+  border: 1px solid rgba(34, 37, 42, 0.1);
+  box-shadow: 0 8px 20px rgba(24, 32, 24, 0.12);
+}
+
+/* Scalloped postage stamp frame for Contact slide */
+.stamp-frame {
+  position: relative;
+  background: #e9e4d7;
+  padding: 16px;
+  box-shadow: 0 12px 28px rgba(24, 32, 24, 0.16);
+  border-radius: 4px;
+  border: 5px dotted #f3f2ee;
+}
+
+/* Print optimization — A4 Landscape slide deck matching fortfolio.pdf */
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 297mm;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    background-color: var(--cream) !important;
+  }
+
+  main {
+    padding-bottom: 0 !important;
+    zoom: 0.82;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .slide-section {
+    break-after: page;
+    page-break-after: always;
+    min-height: 0 !important;
+    padding: 10mm 12mm !important;
+  }
+
+  .slide-section:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  #cover {
+    min-height: 240mm !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .paper-sheet {
+    padding: 24px 32px !important;
+    box-shadow: none !important;
+    border: 1.5px solid rgba(26, 86, 176, 0.2) !important;
+  }
+
+  .polaroid-card,
+  .stamp-frame,
+  article {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  img {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}

@@ -55,8 +55,8 @@ export function IntroSlide() {
             <BlueStar className="w-8 h-8 absolute -bottom-5 right-6 z-20 -rotate-12" />
 
             {/* Top-left crimson tape */}
-            <div className="absolute -top-3 -left-5 -rotate-18 z-20">
-              <WashiTape variant="red" className="text-xs sm:text-sm px-4 py-1.5">
+            <div className="absolute -top-3 -left-2 sm:-left-5 -rotate-12 sm:-rotate-18 z-20">
+              <WashiTape variant="red" className="text-[11px] sm:text-sm px-3 sm:px-4 py-1 sm:py-1.5">
                 SYSTEMATIC
               </WashiTape>
             </div>
@@ -74,15 +74,15 @@ export function IntroSlide() {
             </div>
 
             {/* Bottom-left yellow tape */}
-            <div className="absolute bottom-3 -left-7 -rotate-6 z-20">
-              <WashiTape variant="yellow" className="text-xs px-4 py-1.5">
+            <div className="absolute bottom-3 -left-2 sm:-left-7 -rotate-6 z-20">
+              <WashiTape variant="yellow" className="text-[11px] sm:text-xs px-3 sm:px-4 py-1 sm:py-1.5">
                 DETAIL-ORIENTED
               </WashiTape>
             </div>
 
             {/* Bottom-right yellow tape */}
-            <div className="absolute bottom-8 -right-6 rotate-8 z-20">
-              <WashiTape variant="yellow" className="text-xs px-4 py-1.5">
+            <div className="absolute bottom-9 -right-2 sm:-right-6 rotate-6 sm:rotate-8 z-20">
+              <WashiTape variant="yellow" className="text-[11px] sm:text-xs px-3 sm:px-4 py-1 sm:py-1.5">
                 COORDINATION
               </WashiTape>
             </div>

@@ -131,7 +131,7 @@ export const HOW_I_WORK: WorkStep[] = [
   {
     number: "01",
     title: "RECEIVE & CLARIFY",
-    keywords: "Yêu cầu · Bối cảnh · Mức độ ưu tiên",
+    keywords: "Yêu cầu · Thời hạn · Đầu mối liên quan",
     description:
       "Tiếp nhận đầy đủ yêu cầu từ phòng ban, quản lý hoặc khách hàng; làm rõ đầu việc, thời hạn và các bên liên quan trước khi triển khai.",
     accent: "blue",

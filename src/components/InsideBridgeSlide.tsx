@@ -66,9 +66,9 @@ export function InsideBridgeSlide() {
               các phòng ban.
             </li>
             <li>
-              Theo dõi và quản lý dữ liệu hàng hóa, thương hiệu, sản phẩm và vị
-              trí trưng bày tại showroom; xây dựng bảng theo dõi và hệ thống quản
-              lý trên <strong>Google Sheets</strong>.
+              Cập nhật và theo dõi số liệu hàng hóa, thương hiệu, sản phẩm, vị
+              trí trưng bày tại showroom trên biểu mẫu <strong>Google Sheets</strong>{" "}
+              có sẵn (ứng dụng AI hỗ trợ xử lý bảng biểu &amp; soạn thảo).
             </li>
             <li>
               Quản lý tài sản, trang thiết bị và vật tư văn phòng: cập nhật nhập

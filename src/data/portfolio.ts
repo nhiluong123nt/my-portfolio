@@ -104,7 +104,7 @@ export const PROFILE = {
     {
       title: "DATA & SYSTEMS",
       description:
-        "Tận dụng nền tảng CNTT để xây dựng bảng theo dõi showroom, hàng hóa, tài sản và hồ sơ rõ ràng trên Google Sheets & Excel (MOS 365).",
+        "Tận dụng nền tảng CNTT để nhập liệu, cập nhật và theo dõi số liệu showroom, hàng hóa, tài sản trên biểu mẫu Google Sheets & Excel có sẵn (ứng dụng AI hỗ trợ xử lý bảng biểu).",
     },
     {
       title: "COORDINATION & OPS",
@@ -215,7 +215,7 @@ export const COMPETENCIES_RIGHT: CompetencyItem[] = [
   {
     label: "DATA & SPREADSHEETS",
     description:
-      "Xây dựng bảng theo dõi và hệ thống quản lý dữ liệu hàng hóa, thương hiệu, vị trí trưng bày và báo cáo trên Google Sheets & Microsoft Excel.",
+      "Nhập liệu, cập nhật và theo dõi số liệu hàng hóa, tài sản, vị trí trưng bày trên biểu mẫu Google Sheets & Microsoft Excel có sẵn (ứng dụng AI hỗ trợ xử lý bảng biểu).",
     accent: "blue",
   },
   {
@@ -246,7 +246,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: "Admin Operations – Hành chính & Vận hành (Fresher: 11–12/2026 | Intern: 08–11/2026)",
     period: "08/2026 – 12/2026",
     summary:
-      "Phát triển từ Admin Intern lên Fresher: điều phối vận hành văn phòng, showroom và khu vực livestream; quản lý tài sản – vật tư, thu mua & đề nghị thanh toán chi phí vận hành, theo dõi chấm công Livestreamer/Host và xây dựng hệ thống theo dõi dữ liệu trên Google Sheets.",
+      "Phát triển từ Admin Intern lên Fresher: điều phối vận hành văn phòng, showroom và khu vực livestream; quản lý tài sản – vật tư, thu mua & đề nghị thanh toán chi phí vận hành, theo dõi chấm công Livestreamer/Host và cập nhật dữ liệu trên biểu mẫu Google Sheets.",
     levels: ["EXECUTION", "COORDINATION", "SUPPORT"],
     highlights: [
       {
@@ -262,7 +262,7 @@ export const EXPERIENCES: ExperienceItem[] = [
         level: "COORDINATION",
       },
       {
-        text: "Theo dõi và quản lý dữ liệu hàng hóa, thương hiệu, sản phẩm và vị trí trưng bày tại showroom; xây dựng bảng theo dõi và hệ thống quản lý trên Google Sheets.",
+        text: "Cập nhật, theo dõi số liệu hàng hóa, thương hiệu, sản phẩm và vị trí trưng bày tại showroom trên biểu mẫu Google Sheets có sẵn (ứng dụng AI hỗ trợ xử lý bảng biểu).",
         level: "EXECUTION",
       },
       {
@@ -383,21 +383,21 @@ export const EXPERIENCES: ExperienceItem[] = [
 export const CASE_STUDIES: CaseStudyItem[] = [
   {
     id: "showroom-sheets-system",
-    title: "Hệ thống theo dõi Showroom, Hàng hóa & Tài sản trên Google Sheets",
+    title: "Cập nhật & Theo dõi Dữ liệu Showroom, Hàng hóa & Tài sản trên Google Sheets",
     organization: "Công ty TNHH Inside Bridge Việt Nam",
     period: "08/2026 – 12/2026",
     roleLevel: "EXECUTION & COORDINATION",
     tag: "DATA & INVENTORY OPS",
     summary:
-      "Ứng dụng tư duy hệ thống từ nền tảng CNTT để xây dựng bảng theo dõi hàng hóa, thương hiệu, vị trí trưng bày showroom và nhật ký tài sản nhập – mượn – trả – kiểm kê.",
+      "Cập nhật, đối chiếu và theo dõi số liệu hàng hóa, thương hiệu, vị trí trưng bày showroom cùng nhật ký tài sản nhập – mượn – trả – kiểm kê trên biểu mẫu Google Sheets có sẵn.",
     context:
       "Văn phòng kết hợp showroom trưng bày nhiều thương hiệu/sản phẩm cùng khu vực livestream có tần suất mượn – trả thiết bị và luân chuyển hàng hóa liên tục mỗi ngày.",
     problem:
-      "Nếu không có cấu trúc theo dõi đồng nhất theo thương hiệu, vị trí trưng bày và trạng thái sử dụng, việc kiểm kê, tìm kiếm hàng mẫu cho các ca livestream hoặc đối chiếu tài sản dễ mất thời gian và phát sinh sai lệch.",
+      "Hàng mẫu và thiết bị luân chuyển liên tục cho các ca livestream đòi hỏi việc nhập liệu, cập nhật trạng thái và đối chiếu kiểm kê phải sát sao, tránh thất thoát hoặc sai lệch số liệu.",
     actions: [
-      "Phân nhóm dữ liệu rõ ràng theo thương hiệu, danh mục sản phẩm, vị trí trưng bày tại showroom và tình trạng sử dụng.",
-      "Xây dựng bảng theo dõi và hệ thống quản lý tập trung trên Google Sheets phục vụ cập nhật nhập kho, cấp phát, mượn – trả và điều chuyển.",
-      "Phối hợp với đội vận hành và Live Streamer/Host để cập nhật trạng thái thiết bị, hàng mẫu trước và sau mỗi ca livestream/Hot Live.",
+      "Cập nhật đầy đủ, chính xác số liệu theo thương hiệu, danh mục sản phẩm, vị trí trưng bày tại showroom và tình trạng sử dụng trên biểu mẫu Google Sheets có sẵn.",
+      "Theo dõi sát các lượt nhập kho, cấp phát, mượn – trả, điều chuyển và thực hiện kiểm kê định kỳ; ứng dụng AI hỗ trợ xử lý bảng biểu và rà soát thông tin.",
+      "Phối hợp với đội vận hành và Live Streamer/Host để cập nhật trạng thái thiết bị, hàng mẫu trước và sau mỗi ca livestream/Hot Live; tham gia góp ý chỉnh sửa quy trình vận hành thực tế.",
     ],
     tools: ["Google Sheets", "Google Drive", "Checklist kiểm kê", "Quy trình mượn – trả"],
     outcome:
@@ -758,25 +758,25 @@ export const CV_DOWNLOADS: CvDownloadItem[] = [
     fileName: "CV_LuongThiYenNhi_HCNS_TongHop.pdf",
   },
   {
-    id: "cv-office-admin",
-    label: "CV Office Admin & Operations",
-    subtitle: "Hành chính · Vận hành văn phòng · Vật tư & Tài sản",
-    filePath: "/cv/Luong_Thi_Yen_Nhi_Office_Admin_CV.pdf",
-    fileName: "Luong_Thi_Yen_Nhi_Office_Admin_CV.pdf",
+    id: "cv-admin-hanh-chinh",
+    label: "CV Admin – Hành chính Văn phòng",
+    subtitle: "Vận hành văn phòng · Thu mua · Vật tư & Tài sản",
+    filePath: "/cv/CV_LuongThiYenNhi_Admin_HanhChinh.pdf",
+    fileName: "CV_LuongThiYenNhi_Admin_HanhChinh.pdf",
   },
   {
-    id: "cv-hanh-chinh-le-tan",
-    label: "CV Hành chính – Lễ tân",
-    subtitle: "Tiếp đón · Điều phối lịch hẹn · Hỗ trợ văn phòng",
-    filePath: "/cv/Luong_Thi_Yen_Nhi_Hanh_Chinh_Le_Tan_CV.pdf",
-    fileName: "Luong_Thi_Yen_Nhi_Hanh_Chinh_Le_Tan_CV.pdf",
+    id: "cv-le-tan-hanh-chinh",
+    label: "CV Lễ tân – Hành chính",
+    subtitle: "Tiếp đón chuyên nghiệp · Điều phối lịch hẹn · Hỗ trợ văn phòng",
+    filePath: "/cv/CV_LuongThiYenNhi_LeTan_HanhChinh.pdf",
+    fileName: "CV_LuongThiYenNhi_LeTan_HanhChinh.pdf",
   },
   {
-    id: "cv-pg-pb-coordinator",
-    label: "CV PG/PB Coordinator & Điều phối",
-    subtitle: "Điều phối lịch làm việc · Sự kiện · Vận hành hiện trường",
-    filePath: "/cv/Luong_Thi_Yen_Nhi_PG_PB_Coordinator_CV.pdf",
-    fileName: "Luong_Thi_Yen_Nhi_PG_PB_Coordinator_CV.pdf",
+    id: "cv-tro-ly",
+    label: "CV Trợ lý Bộ phận – Trợ lý Vận hành",
+    subtitle: "Admin & Operation Assistant · Điều phối lịch trình & Dữ liệu",
+    filePath: "/cv/CV_LuongThiYenNhi_TroLy.pdf",
+    fileName: "CV_LuongThiYenNhi_TroLy.pdf",
   },
 ];
 
